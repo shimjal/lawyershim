@@ -297,3 +297,47 @@ button.btn { cursor: pointer; font: inherit; font-weight: 700; font-size: 15.5px
 /* 휴대폰에서만 제목 줄바꿈 */
 .m-br { display: none; }
 @media (max-width: 520px) { .m-br { display: inline; } }
+
+/* field landing pages */
+.field-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; }
+.field-links a, .field-other a { font-weight: 700; color: var(--gold-ink); text-decoration: none; }
+.page-hero .field-links a { color: var(--gold); }
+.field-main { grid-template-columns: 1fr; }
+.field-main .pcard ul { grid-template-columns: repeat(4, 1fr); margin-bottom: 0; }
+@media (max-width: 900px) { .field-main .pcard ul { grid-template-columns: 1fr 1fr; } }
+.field-other { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 24px 0 8px; }
+
+/* header: phone + email buttons */
+.header-ctas { display: flex; gap: 8px; }
+@media (max-width: 520px) {
+  .site-header .wrap { gap: 10px; }
+  .header-ctas { gap: 6px; }
+  .header-cta { padding: 8px 10px; font-size: 12.5px; }
+}
+/* with two header buttons, switch to the menu button earlier so the nav never wraps */
+.nav a { white-space: nowrap; }
+@media (max-width: 1280px) {
+  .nav { display: none; }
+  .nav.open { display: flex; flex-direction: column; gap: 0; position: absolute; top: 64px; left: 0; right: 0; background: var(--dark); padding: 8px 24px 16px; }
+  .nav.open a { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .menu-btn { display: block; margin-left: auto; }
+}
+
+/* case detail: lawyer byline under the title */
+.detail-by { margin: 12px 0 0; font-size: 15px; color: var(--on-dark-2); }
+.detail-by b { color: #fff; font-weight: 700; }
+.detail-by a { color: var(--gold); text-decoration: none; }
+.detail-by a b { color: #fff; }
+.detail-by a:hover { text-decoration: underline; }
+
+/* three header buttons: shorter labels on phones */
+@media (max-width: 520px) {
+  .cta-long { display: none; }
+  .header-cta { padding: 8px 11px; }
+}
+@media (max-width: 370px) {
+  .site-header .wrap { gap: 8px; }
+  .brand span { display: none; }
+  .header-ctas { gap: 4px; }
+  .header-cta { padding: 7px 9px; font-size: 12px; }
+}
