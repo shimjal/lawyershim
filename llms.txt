@@ -17,6 +17,7 @@
 - [성공사례](https://lawyershim.com/cases.html): 직접 수행한 해결사례 전체 (분야별)
 - [군형사 변호사](https://lawyershim.com/military.html): 공군 군법무관 10년, 군형사·징계 업무와 군 관련 해결사례, 자주 묻는 질문
 - [프랜차이즈 변호사](https://lawyershim.com/franchise.html): 가맹거래사 겸 변호사, 가맹사업법 업무와 프랜차이즈 해결사례, 자주 묻는 질문
+- [전체 내용(llms-full.txt)](https://lawyershim.com/llms-full.txt): 해결사례 전문과 자주 묻는 질문 전체
 - [법률가이드](https://lawyershim.com/guides.html): 가맹본부 자문(공정위 소명, 해지절차, 위약금, 특수상권, 네트워크 병원), 군형법·징계 가이드와 에세이 21편
 - 홈의 자주 묻는 질문(FAQ) 48개: 군형사, 프랜차이즈·가맹사업법, 형사, 민사·행정
 - [네이버 블로그](https://blog.naver.com/lawfirm_di)

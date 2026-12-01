@@ -341,3 +341,19 @@ button.btn { cursor: pointer; font: inherit; font-weight: 700; font-size: 15.5px
   .header-ctas { gap: 4px; }
   .header-cta { padding: 7px 9px; font-size: 12px; }
 }
+
+/* field pages: experience + law links */
+.field-exp-block{padding-top:0}
+.field-exp{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:start}
+.field-exp h2{margin:0 0 14px}
+.field-exp p{line-height:1.85;margin:0 0 10px}
+.field-exp-by{color:var(--mid);font-size:.95em}
+.field-law{border:1px solid rgba(169,131,74,.45);border-radius:12px;padding:18px 20px;background:rgba(169,131,74,.06)}
+.field-law h3{margin:0 0 10px;font-size:1.05em}
+.field-law ul{margin:0 0 8px;padding-left:18px}
+.field-law li{margin:6px 0;line-height:1.5}
+.field-law a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.field-law p{font-size:.85em;color:var(--mid);margin:0}
+.faq-a a[href*="law.go.kr"]{text-decoration:underline;text-underline-offset:3px}
+.law-src{font-size:.88em;color:var(--mid)}
+@media (max-width:900px){.field-exp{grid-template-columns:1fr;gap:18px}}
