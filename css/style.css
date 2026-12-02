@@ -355,3 +355,9 @@ button.btn { cursor: pointer; font: inherit; font-weight: 700; font-size: 15.5px
 .guide-body ol,.guide-body ul{margin:0 0 16px;padding-left:22px;line-height:1.85}
 .guide-body a{text-decoration:underline;text-underline-offset:3px}
 .guide-body figure.doc{margin:20px 0}
+
+/* grouped work lists on field pages */
+.area-group + .area-group { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.area-group h4 { font-size: 15px; font-weight: 700; color: var(--ink-2); margin: 4px 0 12px; }
+.field-main .pcard .area-group ul { grid-template-columns: 1fr 1fr; gap: 10px 28px; }
+@media (max-width: 700px) { .field-main .pcard .area-group ul { grid-template-columns: 1fr; } }
